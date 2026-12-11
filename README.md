@@ -51,7 +51,7 @@ Claude only adds or runs such a step when you ask, and names a paid service firs
 ## Your data
 
 - Claude works only in your own Chatigram organization, through the Chatigram connector, and only with what the task needs.
-- The plugin contains only text files and an icon. It runs nothing on your computer and stores nothing itself.
+- The plugin contains only text files. It runs nothing on your computer and stores nothing itself.
 - Claude asks before it publishes, deletes, sends messages to people or uses a paid service.
 - Payments: Claude can set up how your shop takes orders and read sales. It can't buy, pay, transfer or refund.
 
