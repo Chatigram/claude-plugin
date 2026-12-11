@@ -1,13 +1,13 @@
 # Chatigram
 
-Run your business online with [Chatigram](https://chatigram.com/) by describing what you want to Claude: build websites, online shops and any kind of business app, automate the work behind them, talk to customers, and keep your data in one place.
+Run your business online with Chatigram by describing what you want to Claude: build websites, online shops and any kind of business app, automate the work behind them, talk to customers, and keep your data in one place.
 
 ## What you can do
 
 - **Build**: websites, online shops, landing pages and business apps of any kind, such as customer and staff portals, order and request management, support desks, HR tools, bookings and internal tools, with their own sign-in, users and roles, data rules, photos, files and payments.
-- **Automate**: workflows that send emails and messages, update data, call APIs and use the services you connect. They start by themselves with:
+- **Automate**: workflows that send emails and messages and update data. They start by themselves with:
   - a schedule (cron), such as every weekday at 9 AM
-  - a webhook, or an API request that gets its own answer back
+  - a webhook or an API request
   - a new customer message, a new conversation or a changed conversation status
   - a database record that is added, changed or deleted, or a date in it that is reached, for reminders
   - a form or button on your pages, or a click on Run
@@ -19,11 +19,7 @@ The plugin has two parts: the Chatigram connector, which gives Claude the tools 
 
 ## Before you start
 
-You need a Chatigram account and the Admin role in the organization you want to work in. Chatigram has a free plan and paid plans; your plan's limits apply.
-
-1. Add the plugin.
-2. Open its page and connect **Chatigram** under **Connectors**.
-3. Sign in to Chatigram and approve the access it lists. Claude asks again only when a task needs more, such as publishing a Page or sending a reply.
+You need a Chatigram account with the Admin role in the organization you want to work in. Chatigram has a free plan and paid plans; your plan's limits apply. Connect Chatigram from this plugin's page, and Claude can work in your organization.
 
 ## Try it
 
@@ -40,7 +36,7 @@ Claude builds drafts you can look at first. It asks before it publishes, deletes
 
 ## Photos and files
 
-Files attached to a Claude chat are not passed to Chatigram. Drop photos, your logo or documents in the Application's **Files** in Chatigram, or give Claude a public web address, and Claude uses them from there.
+Files attached to a Claude chat are not passed to Chatigram. Add photos, your logo or documents to the Application's **Files** in Chatigram, and Claude uses them from there.
 
 ## Other AI models
 
@@ -52,21 +48,15 @@ Claude writes its own answers. Some Chatigram features hand a task to another AI
 
 Claude only adds or runs such a step when you ask, and names a paid service first.
 
-## What it sends and where
+## Your data
 
-- Everything goes to one place: your own Chatigram organization, through `https://app.chatigram.com/mcp/claude`. Claude sends the details of the task, such as page text, records you ask it to add, and workflow settings, and reads back what the task needs.
-- The plugin contains only text files and an icon. It runs no programs or hooks on your computer and stores nothing itself.
-- Passwords, card details and API keys are entered only on Chatigram's or the provider's own pages, never in the chat.
-- Payments: Claude can set up how your shop takes orders, switch online payment on or off when you ask, and read sales. It has no tool to buy, pay, transfer or refund.
-- Workflows you build can contact services you connect in Chatigram. Claude names a paid service and asks before it adds or runs one.
+- Claude works only in your own Chatigram organization, through the Chatigram connector, and only with what the task needs.
+- The plugin contains only text files and an icon. It runs nothing on your computer and stores nothing itself.
+- Claude asks before it publishes, deletes, sends messages to people or uses a paid service.
+- Payments: Claude can set up how your shop takes orders and read sales. It can't buy, pay, transfer or refund.
 
 You can disconnect Chatigram in Claude's connector settings at any time.
 
 ## Help
 
-- Documentation: https://docs.chatigram.com/
-- Support and security reports: https://chatigram.com/contact/
-- Privacy policy: https://chatigram.com/privacy/
-- Terms: https://chatigram.com/terms/
-
-Chatigram is made by IT KEY SOFTWARE.
+Documentation, support, privacy policy and terms are linked on this listing. Chatigram is made by IT KEY SOFTWARE.
