@@ -56,7 +56,7 @@ When palette, colours, type and widget props can't express something, add CSS in
 - `[data-widget="<widget id>"]` for one widget;
 - `#page-section-<anchor>` for a Section with that anchor.
 
-Useful for: shadows and borders on cards, gradient bands, hover effects, letter-spacing, a sticky call to action, a highlight ribbon. Use the theme's variables so colours stay consistent: var(--accent), var(--ink), var(--muted), var(--page), var(--paper), var(--wash), var(--edge), var(--radius). Not allowed: url(), @import, @font-face and backslashes. Keep it short; the theme and widget props come first. Leave built-in parts alone: no generated class names (`[class*="_..."]`), no rules on the header's cart link and no restyling of Records cards. Those rules override cardStyle, imageRatio and the header and break when Chatigram updates them; applications_check_design reports them as STYLESHEET_INTERNALS.
+Useful for: shadows and borders on cards, gradient bands, hover effects, letter-spacing, a sticky call to action, a highlight ribbon. Use the theme's variables so colours stay consistent: var(--accent), var(--ink), var(--muted), var(--page), var(--paper), var(--wash), var(--edge), var(--radius). Not allowed: url(), imports, font-face rules and backslashes. Keep it short; the theme and widget props come first. Leave built-in parts alone: no generated class names (`[class*="_..."]`), no rules on the header's cart link and no restyling of Records cards. Those rules override cardStyle, imageRatio and the header and break when Chatigram updates them; applications_check_design reports them as STYLESHEET_INTERNALS.
 
 Example:
 
@@ -79,7 +79,7 @@ Set details true so a click on a card opens a window with the large photo, every
 
 ## 9. Phones
 
-Grids become one column on phones by themselves. Set style.mobile for heights or widths that should change, and keep at most two buttons in a row.
+Grids become one column on phones by themselves. Set style → mobile for heights or widths that should change, and keep at most two buttons in a row.
 
 ## 10. Quality bar
 

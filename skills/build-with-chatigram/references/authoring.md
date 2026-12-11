@@ -34,7 +34,7 @@ Only use set_activation or execute_workflow when the user requests the correspon
 
 A scheduled (CRON) workflow runs on its schedule. If the person wants one extra run now, they start it from the workflow editor in Chatigram; execute_workflow runs MANUAL workflows only.
 
-Before changing a trigger, resource schema, output contract, node name/removal or Property, use workflow_dependencies and inspect the exact affected paths. Structured Variable.name and StringComparison.variable references are checked, including protected fields without disclosing values. Node rename updates structured references atomically. Trigger conversion can supply variableRemapping from removed names to valid existing inputs; never replace missing event values with empty strings or invented events. Literal/provider-specific templates are not covered by this analysis. Review those separately before claiming completeness.
+Before changing a trigger, resource schema, output contract, node name/removal or Property, use workflow_dependencies and inspect the exact affected paths. Structured Variable → name and StringComparison.variable references are checked, including protected fields without disclosing values. Node rename updates structured references atomically. Trigger conversion can supply variableRemapping from removed names to valid existing inputs; never replace missing event values with empty strings or invented events. Literal/provider-specific templates are not covered by this analysis. Review those separately before claiming completeness.
 
 Readable configuration is classified by field. Redacted fields, omitted values, null and empty values are distinct. Preserve opaque account references by editing the owned draft narrowly. HTTP/Signed API request patches preserve signing and protected headers. Only classified public headers and non-secret fields are editable. Existing destination edits stay on the same static origin; dynamic destinations, credential-bearing fields and changes of origin require secure setup. Never reconstruct a whole request from a partial read.
 
@@ -42,7 +42,7 @@ Use execution_status for recorded terminal reason and step count; unavailable hi
 
 ## Expressions and portable workflows
 
-Read actual variable names from read_workflow or preview_draft. A constant expression uses [{"$tag":"Constant","value":"Example"}]; a variable expression uses [{"$tag":"Variable","name":"actual.variable.name"}]. Do not invent output names.
+Read actual variable names from read_workflow or preview_draft. A constant expression uses a list with one object tagged Constant and its value; a variable expression uses a list with one object tagged Variable and the variable's name. Do not invent output names.
 
 For imports, use a complete chatigram-workflow version 1 document. Keep metadata, workflow settings, trigger, properties, nodes and gotos. Each node needs a unique UUID, name, parentId, branchIndex, type and data matching its discovered contract. A null parent attaches to the trigger. Review destination resource IDs and connections explicitly. Do not rebuild a protected copy from redacted read_workflow output; use duplicateWorkflowId instead.
 
