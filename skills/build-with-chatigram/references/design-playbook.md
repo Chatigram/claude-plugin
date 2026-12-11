@@ -22,7 +22,7 @@ Single Pages that are not in an Application set the same choices in their own de
 Start from the closest complete starter in pages_templates; the list shows the titles, and the same tool with a title returns the full definition (Business services, Restaurant and café, Beauty & wellness, Product launch, Fitness studio, Event) or copy sections from pages_blocks with fresh widget ids, then rewrite the copy and images for this business.
 
 - Professional sections: Hero · text and photo, Hero · full photo, Hero · slides, Features · three columns, How it works · steps, Statistics band, Testimonials, Reviews · carousel, Pricing · three plans, Team, Product cards, Call to action band.
-- Order for a home page: Hero, a short trust strip, products or services, story with a photo, reviews, call to action, then the footer from the template.
+- Order for a home page: Hero, a short trust strip, products or services, story with a photo, reviews only when the owner gives real ones, call to action, then the footer from the template.
 - Inner pages (catalogue, cart, orders, forms): a short heading Section and the working widget.
 - Section props: eyebrow, heading, description, anchor (for #links), tone "accent" for a filled colour band, presentation "hero" for a photo hero, width "full" and fullBleed for edge-to-edge bands.
 
@@ -30,7 +30,7 @@ Start from the closest complete starter in pages_templates; the list shows the t
 
 - Text variants: eyebrow (short label), display (the page headline, once per page), heading (section or card title), lead (introduction), body, caption.
 - Headlines under ten words, leads under 30. Real, specific copy; no lorem ipsum, no "Sample".
-- Mark example reviews as examples until real ones arrive.
+- Reviews and testimonials hold only real customers' words that the owner gives you. Never write them, not even as examples; leave the section out until the owner has them.
 
 ## 4. Buttons, links and icons
 
