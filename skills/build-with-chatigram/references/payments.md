@@ -27,7 +27,7 @@ Prices always come from the server: the products table or the PayButton's amount
 
 ## Orders without online payment
 
-applications_set_manual_orders: enabled true, currency (three letters, for example USD, EUR, GBP, CAD or JPY), optional currencyLabel (a word shown after amounts), instructions (how to pay, shown after the order) and paymentLink (an https page of the owner's own where {amount}, {currency} and {reference} are filled in, such as https://paypal.me/name/{amount}{currency}).
+applications_set_manual_orders: enabled true, currency (three letters, for example USD, EUR, GBP, CAD or JPY), optional currencyLabel (a word shown after amounts), instructions (how to pay, shown after the order) and paymentLink (an https page of the owner's own where {amount}, {currency} and {reference} are filled in, such as the owner's payment page
 
 The Cart shows Place order and a PayButton saves a request; both save an order as Awaiting confirmation and show the reference, the instructions and the payment link. The owner changes Status by hand: Confirmed, Paid, Shipped, Completed or Canceled.
 
