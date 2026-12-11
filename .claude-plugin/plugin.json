@@ -1,0 +1,30 @@
+{
+  "name": "chatigram",
+  "displayName": "Chatigram",
+  "version": "0.1.2",
+  "description": "Build websites, online shops, booking systems, portals and apps, automate workflows with schedules (cron), webhooks and API triggers, answer customers on Live Chat, Telegram and WhatsApp, and manage databases and dashboards in your Chatigram organization.",
+  "author": {
+    "name": "IT KEY SOFTWARE",
+    "url": "https://chatigram.com/"
+  },
+  "homepage": "https://chatigram.com/",
+  "privacyPolicyUrl": "https://chatigram.com/privacy/",
+  "keywords": [
+    "website",
+    "online-shop",
+    "booking",
+    "app-builder",
+    "workflow",
+    "automation",
+    "cron",
+    "scheduling",
+    "webhook",
+    "api",
+    "telegram",
+    "whatsapp",
+    "live-chat",
+    "inbox",
+    "database",
+    "dashboard"
+  ]
+}
