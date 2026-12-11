@@ -42,6 +42,16 @@ Claude builds drafts you can look at first. It asks before it publishes, deletes
 
 Files attached to a Claude chat are not passed to Chatigram. Drop photos, your logo or documents in the Application's **Files** in Chatigram, or give Claude a public web address, and Claude uses them from there.
 
+## Other AI models
+
+Claude writes its own answers. Some Chatigram features hand a task to another AI model, which then writes that part of the answer:
+
+- **Chatigram AI**: built-in workflow steps such as Ask AI and Summarize use AI models that Chatigram runs for you, from OpenAI, Anthropic (Claude), Google (Gemini), Groq or OpenRouter.
+- **Your own AI accounts**: AI and OpenAI workflow steps, and transcribing or describing Inbox attachments, use the AI account you connect in Chatigram, such as OpenAI, Google Gemini, Groq or OpenRouter. That provider runs the model, and it may charge your account.
+- **Assistant replies**: a workflow that answers customers on a Line can use one of these models to write the reply.
+
+Claude only adds or runs such a step when you ask, and names a paid service first.
+
 ## What it sends and where
 
 - Everything goes to one place: your own Chatigram organization, through `https://app.chatigram.com/mcp/claude`. Claude sends the details of the task, such as page text, records you ask it to add, and workflow settings, and reads back what the task needs.
