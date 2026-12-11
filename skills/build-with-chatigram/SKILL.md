@@ -1,6 +1,6 @@
 ---
 name: build-with-chatigram
-description: Build and manage websites, online shops, booking systems, portals, forms, databases and automated workflows in Chatigram. Use when the user mentions Chatigram, or asks to create, change, check or publish a Chatigram Application, Page, workflow, database, Live Chat or Inbox reply.
+description: Build and manage websites, online shops, business apps, portals, forms, databases, dashboards and automated workflows in Chatigram. Use when the user mentions Chatigram, or asks to create, change, check or publish a Chatigram Application, Page, workflow, database, Live Chat or Inbox reply.
 ---
 
 # Chatigram Workspace

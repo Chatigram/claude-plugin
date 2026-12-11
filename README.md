@@ -1,10 +1,10 @@
 # Chatigram
 
-Run your business online with [Chatigram](https://chatigram.com/) by describing what you want to Claude: build websites, online shops, booking systems, portals and apps, automate the work behind them, answer customers, and keep your data in one place.
+Run your business online with [Chatigram](https://chatigram.com/) by describing what you want to Claude: build websites, online shops and any kind of business app, automate the work behind them, talk to customers, and keep your data in one place.
 
 ## What you can do
 
-- **Build**: websites, online shops, booking systems, customer and staff portals, help centers and single pages, with their own sign-in, users and roles, photos, files and payments.
+- **Build**: websites, online shops, landing pages and business apps of any kind, such as customer and staff portals, order and request management, support desks, HR tools, bookings and internal tools, with their own sign-in, users and roles, data rules, photos, files and payments.
 - **Automate**: workflows that send emails and messages, update data, call APIs and use the services you connect. They start by themselves with:
   - a schedule (cron), such as every weekday at 9 AM
   - a webhook, or an API request that gets its own answer back
@@ -27,13 +27,14 @@ You need a Chatigram account and the Admin role in the organization you want to 
 
 ## Try it
 
-- "I have a small yoga studio. Use Chatigram to make me a website where people can see our classes, sign up and book."
+- "Build a customer portal in Chatigram where clients sign in, send requests and follow their status, and my team manages them."
 - "Create an online shop in Chatigram for my ceramics, with sample products I can replace later. Don't publish it yet."
 - "Draft a Chatigram workflow that runs every weekday at 9 AM and sets a greeting. Keep it switched off so I can review it."
 - "Make a Chatigram workflow that receives a webhook from my form and adds the person to my Customers table."
 - "When a new order is added to my Orders table in Chatigram, prepare an email to the customer. Keep it off until I say so."
 - "Show me the Chatigram conversations from today that still need an answer."
-- "Make a Chatigram dashboard that shows this month's bookings from my database."
+- "Make a Chatigram dashboard that shows this month's sales and open requests from my database."
+- "I have a small yoga studio. Use Chatigram to make me a website where people can see our classes, sign up and book."
 
 Claude builds drafts you can look at first. It asks before it publishes, deletes, sends messages to people or uses a paid service.
 
