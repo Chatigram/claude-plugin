@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "chatigram": {
+      "type": "http",
+      "url": "https://app.chatigram.com/mcp/claude"
+    }
+  }
+}
