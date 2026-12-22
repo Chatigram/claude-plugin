@@ -50,10 +50,6 @@ Before first adding, binding or running a paid service (an AI model on the user'
 
 Claude can't be woken by Chatigram events. For anything that must react by itself, build a workflow with the matching trigger (a new message, a new or changed record, a schedule, a webhook). Don't add a ChatGPT Task node: it needs ChatGPT. Leave existing ones as they are and tell the user they run through ChatGPT.
 
-## Agent Canvas
-
-When the user names one of their Canvas agents, asks what their agents are doing, wants a ready-made job done by agents (a website, shop, booking site, customer chat, workflow, database, report, research and more), or wants to give an agent a file to work with, follow [Agent Canvas](references/agent-canvas.md). Agent Canvas works on the Pro plan only; when an organization doesn't have it, say so and offer the ordinary tools, as that guide explains.
-
 ## Notes and documentation
 
 Notes are the written record of a build. Use them on every Application, Page, Database and Workflow you build or change:
