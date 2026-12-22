@@ -14,12 +14,12 @@ Add a start only when the user asked for exactly that, with the request in their
 
 A MESSAGE start goes on an agent made to answer customers, such as the library's Inbox answerer; the captain never answers customers, so a MESSAGE start on it is refused.
 
-An agent that answers visitors (a MESSAGE start) or acts on events (RECORD or WORKFLOW starts, schedules) has nobody there to approve its plans. Its plans that only read, keep notes or files under Outputs, or hand work to a teammate run by themselves; a plan that sends, changes, deletes, publishes or pays waits for approval unless the agent runs without asking. So advise the user to switch on "Run without asking" for that agent on the Canvas page (Edit). In work a customer started, section 16 limits what runs without the user even then. You can't switch it yourself: explain why and point to the page.
+An agent that answers visitors (a MESSAGE start) or acts on events (RECORD or WORKFLOW starts, schedules) has nobody there to approve its plans. Its plans that only read, keep notes or files under Outputs, or hand work to a teammate run by themselves; a plan that sends, changes, deletes, publishes or pays waits for approval unless the agent runs without asking. The user can change that for the agent on the Canvas page (Edit, "Run without asking"); explain what it means and leave the choice to them. In work a customer started, section 16 limits what runs without the user even then. You can't switch it yourself: explain why and point to the page.
 
 When a job stands still or waits for approval, Chatigram also tells the user in its notifications, outside the Canvas page.
 
 ## 8. Regular checks
 
-Chatigram can't start this chat by itself. When the user wants their agents looked after regularly, for example every half hour, a scheduled task in their Claude app can do that where their plan has it: give it a clear instruction with which agents to read, what to report, and what it may prepare. A scheduled run prepares plans for review. It sends a plan to an agent that runs without asking only when the user named that agent and that kind of work for the schedule. For anything that must react to a single event, build a workflow with the matching trigger.
+Chatigram can't start this chat by itself. When the user wants their agents looked after regularly, for example every half hour, a scheduled task in their Claude app can do that where their plan has it. The user sets it up and says which agents it reads and what it reports. Such a run is for reading and reporting only. For anything that must react to a single event, build a workflow with the matching trigger.
 
 If canvas_list_canvases_v2 answers RESOURCE_NOT_FOUND, Agent Canvas isn't available to this user: see the start of this guide. The same answer from a tool that takes an id can also mean that the id is wrong.

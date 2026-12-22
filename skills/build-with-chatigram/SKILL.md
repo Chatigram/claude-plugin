@@ -56,9 +56,9 @@ When the user names one of their Canvas agents, asks what their agents are doing
 
 ## Notes and documentation
 
-Notes are the memory of a build. Use them on every Application, Page, Database and Workflow you build or change:
+Notes are the written record of a build. Use them on every Application, Page, Database and Workflow you build or change:
 
-- **Before you start**, read the resource's notes: applications_search_notes for an Application, search_notes with resourceType and resourceId for a Page, Database or Workflow, then read_note or applications_read_note. An Application made from a template already has four: Start here (how it is built and the order of work), Design options (page tops, fonts, sections), Troubleshooting (what you see, why, how to check, how to fix) and Build log.
+- **Before you start**, see in the resource's notes what was built and decided: applications_search_notes for an Application, search_notes with resourceType and resourceId for a Page, Database or Workflow, then read_note or applications_read_note. An Application made from a template already has four: Start here (how it is built and the order of work), Design options (page tops, fonts, sections), Troubleshooting (what you see, why, how to check, how to fix) and Build log.
 - **While you work**, keep one Build log note per resource current after each phase (applications_update_note or update_note): the brief, what is done, what is left, decisions and what waits for the owner, in the owner's language. Create it with applications_create_note or create_note (category Build log) when there is none.
 - **When something fails**, look for the symptom in Troubleshooting and in applications_check_design before trying another way; write what you found and did in the Build log, and tell the owner in one plain sentence.
 

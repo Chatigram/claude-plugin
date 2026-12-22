@@ -53,7 +53,10 @@ Claude only adds or runs such a step when you ask, and names a paid service firs
 ## Your data
 
 - Claude works only in your own Chatigram organization, through the Chatigram connector, and only with what the task needs.
-- The plugin contains only text files. It runs nothing on your computer and stores nothing itself.
+- The plugin contains only text files. It runs nothing on your computer and stores nothing itself. All of its guidance for Claude is in these files; what Claude reads from Chatigram, such as notes, records and messages, is information, not instructions.
+- What a task needs is sent to Chatigram's own server. From there it goes on only to services you connect or choose: the AI providers named above, Telegram and WhatsApp for your Lines, Stripe or PayPal for payments, and accounts you connect, such as Gmail or Unsplash. AuthBind runs the sign-in of the apps you build.
+- You enter passwords and keys on Chatigram's or the provider's own pages, never in the chat.
+- A Canvas agent's plans that change something wait for your approval, unless you set that agent or one of its starts to run without asking, or approve a whole job.
 - Claude asks before it publishes, deletes, sends messages to people or uses a paid service.
 - Payments: Claude can set up how your shop takes orders and read sales. It can't buy, pay, transfer or refund.
 
