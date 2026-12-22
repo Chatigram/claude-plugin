@@ -13,6 +13,7 @@ Run your business online with Chatigram by describing what you want to Claude: b
   - a form or button on your pages, or a click on Run
 - **Talk to customers**: connect Lines for Live Chat, Telegram and WhatsApp, choose which workflows answer them, read Inbox conversations, draft replies and send them when you agree.
 - **Organize data**: databases, tables and records, dashboards and live data on your pages.
+- **Work with AI agents** (Pro plan): keep a team of named agents on your Agent Canvas, give them tasks or ready-made jobs, approve their plans and follow the work.
 - **Stay in control**: look at real previews first, publish when you are ready, and keep notes on everything that was built.
 
 The plugin has two parts: the Chatigram connector, which gives Claude the tools to work in your Chatigram organization, and a skill with Chatigram's guides for design, shops, sign-in, payments, files, databases, workflows and customer conversations.
@@ -42,8 +43,9 @@ Files attached to a Claude chat are not passed to Chatigram. Add photos, your lo
 
 Claude writes its own answers. Some Chatigram features hand a task to another AI model, which then writes that part of the answer:
 
-- **Chatigram AI**: built-in workflow steps such as Ask AI and Summarize use AI models that Chatigram runs for you, from OpenAI, Anthropic (Claude), Google (Gemini), Groq or OpenRouter.
+- **Built-in AI steps**: workflow steps such as Ask AI and Summarize use AI models that Chatigram runs for you, from OpenAI, Anthropic (Claude), Google (Gemini), Groq or OpenRouter.
 - **Your own AI accounts**: AI and OpenAI workflow steps, and transcribing or describing Inbox attachments, use the AI account you connect in Chatigram, such as OpenAI, Google Gemini, Groq or OpenRouter. That provider runs the model, and it may charge your account.
+- **Canvas agents**: each agent works with the AI that Chatigram runs for you, or with the AI account the owner sets on it, from OpenAI, Anthropic (Claude), Google (Gemini), Groq, OpenRouter or another provider the owner chooses.
 - **Assistant replies**: a workflow that answers customers on a Line can use one of these models to write the reply.
 
 Claude only adds or runs such a step when you ask, and names a paid service first.

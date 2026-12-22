@@ -20,6 +20,8 @@ Preview schema changes and describe affected columns or data loss. Table/column 
 
 read_records uses 1-based pages. Use actual column IDs or supported system keys _id and _createdAt for filters/sorts. Record writes map actual column UUIDs to supported strings, numbers, booleans or null. IMAGE values refer to an existing owned image. Read the returned shape: unfiltered rows can expose id, createdAt and values; filtered/sorted rows can use column UUID keys.
 
+Find data step by step and read only what answers the question: list_databases with a query from the business or database name the user uses, then list_tables of that database, then inspect_table once for its column IDs, then read_records with only the columns that answer, a CONTAINS filter on one distinctive word or number (never a whole sentence) and a small pageSize. To count, use countOnly instead of reading rows; for "the latest", sort by _createdAt descending with pageSize 1 to 10. Several databases may hold a table of the same name: take the one in the database the user means. When nothing matches, widen once (another word, or the newest records) before saying it is not there.
+
 Record operations can trigger enabled workflows and webhooks. Operate only within the user's authorized scope. Routine record operations inside an approved automation do not require structural-deletion confirmation.
 
 ## Lines and channels

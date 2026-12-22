@@ -8,23 +8,29 @@ applications_set_theme sets the look every page shares, in a new draft revision.
 
 - **palette**: a ready set of colours. forest (natural), clay (warm, crafts), marine and ocean (calm, health, travel), slate and graphite (corporate, tech), indigo (modern services), rose (beauty, fashion), amber (food, hospitality), plum (creative, events).
 - **colors**: brand colours as #rrggbb, applied on top of the palette. accent (buttons, links, highlights), accentText (text on accent), background (page), surface (cards), text, muted (secondary text), border, tint (light wash of the accent), deep (dark accent), header and headerText, footer and footerText. Two to four strong choices are enough; keep text readable on every background.
-- **typography**: modern (clean sans), geometric, editorial (serif headlines), classic (serif), rounded (friendly), persian (for Persian and Arabic text; use it whenever the visitors read Persian or Arabic).
+- **typography**: modern (clean sans), geometric, editorial (serif headlines), classic (serif), rounded (friendly), and the right-to-left preset, whose value is persian (use it whenever the visitors read a right-to-left script).
 - **corners**: crisp, soft or round.
 - **direction** rtl and **language** (fa, ar, ...) for right-to-left Applications. Menus, buttons, sign-in screens and system messages then read right to left in that language.
 - **css**: an optional stylesheet for this Application only (see section 7).
 
-Example for a premium phone shop in Persian: palette graphite, colors accent #c9f36a, accentText #10241d, background #f4f6f3, header #10241d, headerText #ffffff, footer #10241d, footerText #e8efe9, typography persian, corners soft, direction rtl, language fa.
+applications_set_fonts chooses the heading font (headingFont) and the text font (bodyFont) one by one, over the typography. The fonts are served with the Application, so every visitor sees them on any device; a later applications_set_theme keeps them. The choices: clean sans inter, manrope, dm-sans, plus-jakarta-sans, outfit; geometric and bold poppins, montserrat, space-grotesk, oswald (condensed, for headings); friendly nunito, rubik; serif playfair-display, fraunces, lora, source-serif; technical jetbrains-mono; Persian and Arabic vazirmatn, noto-sans-arabic. Pairings that work: playfair-display with inter (restaurants, hotels, fashion), fraunces with dm-sans (crafts, cafés), space-grotesk with inter (technology), oswald with source-serif (sport, events), poppins for both (friendly services), vazirmatn for both in Persian or Arabic. One heading font and one text font; a font outside this list can't be loaded, so offer the closest one and say so.
 
-Single Pages that are not in an Application set the same choices in their own definition theme (palette, typography, corners, direction).
+Example for a premium phone shop: palette graphite, colors accent #c9f36a, accentText #10241d, background #f4f6f3, header #10241d, headerText #ffffff, footer #10241d, footerText #e8efe9, typography modern, corners soft, direction ltr, language en.
+
+Single Pages that are not in an Application set the same choices in their own definition theme (palette, typography, headingFont, bodyFont, corners, direction).
 
 ## 2. Build each page from sections
 
 Start from the closest complete starter in pages_templates; the list shows the titles, and the same tool with a title returns the full definition (Business services, Restaurant and café, Beauty & wellness, Product launch, Fitness studio, Event) or copy sections from pages_blocks with fresh widget ids, then rewrite the copy and images for this business.
 
+To take one section instead of the whole lists, call pages_component with component "Section" and example set to the section's name, such as "Hero · full photo" or "Call to action band". In a definition a widget needs its type and props: version, id and an empty props are filled in when left out, and a video on a page is a MediaPlayer with the file's address as source.
+
 - Professional sections: Hero · text and photo, Hero · full photo, Hero · slides, Features · three columns, How it works · steps, Statistics band, Testimonials, Reviews · carousel, Pricing · three plans, Team, Product cards, Call to action band.
 - Order for a home page: Hero, a short trust strip, products or services, story with a photo, reviews only when the owner gives real ones, call to action, then the footer from the template.
 - Inner pages (catalogue, cart, orders, forms): a short heading Section and the working widget.
 - Section props: eyebrow, heading, description, anchor (for #links), tone "accent" for a filled colour band, presentation "hero" for a photo hero, width "full" and fullBleed for edge-to-edge bands.
+- The top of a home page: presentation "cover" fills the section with its picture and sets the heading, description and children over it in white; presentation "aurora" is a slowly moving gradient in the theme's colours, for a top without a photo. Both take fullBleed, minHeight (auto, tall, screen), contentAlign (start, center) and backdrop (orbs, grid, rings or beams: a decorative layer in the theme's colours, which also works on other sections). A cover takes scrim (soft, medium, strong: choose strong over a bright photo) and always an alt text. A Card with surface translucent inside either one is frosted glass.
+- A video background: set video on a cover section to the address of a short video file from the Application's Files. It plays muted in a loop behind the content, with a pause button; the section's picture shows first and stays for visitors who prefer less motion. Keep it 8 to 20 seconds, 720p, under about 6 MB, without sound or text, and set the picture too. A video site's page address is not a video file: use a MediaPlayer for those. Screenshots show the picture, never the motion, so tell the user it moves on the real page. One moving thing per screen.
 
 ## 3. Text
 
@@ -45,7 +51,7 @@ Photos make the design; follow [files and images](files-and-images.md). Every im
 
 ## 6. Motion
 
-Sections fade in gently as visitors scroll and cards lift on hover. Slides show one child at a time (autoplay with interval 3–15 seconds for a hero, arrows, dots, peek for carousels). Set theme.motion "none" on a still page such as a dashboard. Screenshots always show the finished page without motion.
+Sections fade in gently as visitors scroll and cards lift on hover. Slides show one child at a time (autoplay with interval 3–15 seconds for a hero, arrows, dots, peek for carousels). Set theme.motion "none" on a still page such as a dashboard. A short video, kept in the Application's Files, can be the moving background of the page's top: a MediaPlayer with appearance "background", its heading and description over the video and a poster picture for the first moment (see files-and-images). Keep such a video short, quiet and small (a few seconds, under 20 MB). Screenshots always show the finished page without motion.
 
 ## 7. The stylesheet
 
@@ -92,7 +98,7 @@ Check every screenshot against this list before you report:
 - **Cards:** same photo shape, short name, one line of description, price with currency; rows are full (4, 6 or 8 items), no single card alone.
 - **Footer:** on every page: name and one sentence, main links, contact links, a copyright line.
 - **Text:** real copy in the visitors' language, consistent tone, no developer words.
-- **Direction:** right-to-left text has direction rtl and the persian typography (or a font that suits it).
+- **Direction:** right-to-left text has direction rtl and the right-to-left typography preset (or a font that suits it).
 - **Phone:** nothing overflows or is cut off, buttons are easy to tap, images keep their proportions.
 - **Working parts:** every button leads somewhere, the cart adds items, signed-in pages are protected.
 

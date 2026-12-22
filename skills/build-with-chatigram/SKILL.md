@@ -50,11 +50,15 @@ Before first adding, binding or running a paid service (an AI model on the user'
 
 Claude can't be woken by Chatigram events. For anything that must react by itself, build a workflow with the matching trigger (a new message, a new or changed record, a schedule, a webhook). Don't add a ChatGPT Task node: it needs ChatGPT. Leave existing ones as they are and tell the user they run through ChatGPT.
 
+## Agent Canvas
+
+When the user names one of their Canvas agents, asks what their agents are doing, wants a ready-made job done by agents (a website, shop, booking site, customer chat, workflow, database, report, research, pictures and more), or wants to give an agent a file to work with, follow [Agent Canvas](references/agent-canvas.md). Agent Canvas works on the Pro plan only; when an organization doesn't have it, say so and offer the ordinary tools, as that guide explains.
+
 ## Notes and documentation
 
 Notes are the memory of a build. Use them on every Application, Page, Database and Workflow you build or change:
 
-- **Before you start**, read the resource's notes: applications_search_notes for an Application, search_notes with resourceType and resourceId for a Page, Database or Workflow, then read_note or applications_read_note. An Application made from a template already has three: Start here (how it is built and the order of work), Troubleshooting (what you see, why, how to check, how to fix) and Build log.
+- **Before you start**, read the resource's notes: applications_search_notes for an Application, search_notes with resourceType and resourceId for a Page, Database or Workflow, then read_note or applications_read_note. An Application made from a template already has four: Start here (how it is built and the order of work), Design options (page tops, fonts, sections), Troubleshooting (what you see, why, how to check, how to fix) and Build log.
 - **While you work**, keep one Build log note per resource current after each phase (applications_update_note or update_note): the brief, what is done, what is left, decisions and what waits for the owner, in the owner's language. Create it with applications_create_note or create_note (category Build log) when there is none.
 - **When something fails**, look for the symptom in Troubleshooting and in applications_check_design before trying another way; write what you found and did in the Build log, and tell the owner in one plain sentence.
 

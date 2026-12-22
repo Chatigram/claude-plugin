@@ -9,6 +9,7 @@ Chatigram keeps images and files in three places. Pick by what the file is for:
 | The file is… | Put it in | How |
 | --- | --- | --- |
 | A picture or document for the pages: hero photo, story photo, logo, menu PDF | The Application's Files (public) | the user drops it in Files, or applications_file_import, then an Image or file widget (its type is in pages_schema) |
+| A video or sound for the pages: a moving hero background, a product clip, a podcast | The Application's Files (public) | stored as pictures are, then a MediaPlayer widget |
 | A picture that belongs to one row: a product, a service, a team member, a listing | A Database IMAGE column | database_image_upload, then put the imageId in the row |
 | A private document that belongs to one row: a CV, contract, receipt, ID photo | A Database FILE column | database_file_upload, then put the fileId in the row |
 | A file a visitor sends from a page | A FileUpload in a form, or a Records form with a FILE column | see "Let visitors send a file with a form" below |
@@ -37,7 +38,8 @@ The same file uploaded twice returns the stored copy. applications_files lists t
 
 - Image widget: props {"imageSource": "file", "source": "<the file's url>", "alt": "<description>"}. Section backgrounds take the same image fields, and any widget's or the page's style.backgroundImage takes a file's url too.
 - file widget (its type is in pages_schema), to offer a PDF or document: props {"source": "<url>", "label": "Get the menu", "fileName", "contentType", "size", "appearance": "card" | "button" | "link"}. Copy fileName, contentType and size from the file.
-- Both work on route Pages and in Master Template regions. Save the draft and preview it; visitors see the change after the next authorized publish.
+- MediaPlayer widget, to play a video or a sound file: props {"source": "<the file's url>", "kind": "video" | "audio", "contentType", "fileName", "poster": "<an image file's url shown before a video plays>", "heading", "description", "appearance": "card" | "full-width" | "background", "controls", "autoplay", "muted", "loop", "height": "small" | "medium" | "large"}. Copy kind, contentType and fileName from the file. "background" makes a video the moving background of a page's top: it fills the width, plays muted in a loop without controls and shows heading and description over it; give it a poster too: visitors see it while the video loads, and preview screenshots show the poster (or a plain "Video" frame), never the moving video. A video that starts by itself always plays muted. YouTubePlayer stays the widget for YouTube links.
+- All three work on route Pages and in Master Template regions. Save the draft and preview it; visitors see the change after the next authorized publish.
 
 ## Make images look good
 

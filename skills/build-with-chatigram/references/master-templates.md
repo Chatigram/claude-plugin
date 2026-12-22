@@ -14,6 +14,7 @@ An Application is a list of routes (a path such as /, /catalog or /cart, each sh
 - **before**: widgets above the page, inside the header bar (for example the Authentication widget for sign-in and the visitor's account).
 - **after**: the footer. Build it from a full-width Section (fullBleed true) with the business name and one sentence, the main links, contact links (mailto:, tel:) and a copyright line.
 - **composition** left and right: optional sidebars for portals and dashboards, with tablet and mobile arrangements (SIDE, ABOVE, BELOW, HIDDEN). menuRegion moves the menu into a sidebar.
+- A layout saved for the first time without composition gets the header with the brand, the menu and the cart by itself. One stored without it keeps its plain header until you save composition {"left":[],"right":[],"menuRegion":"before"}.
 - Region widgets are ordinary Page widgets with unique ids; applications_master_catalog lists what regions accept and offers starters (blank, sidebar, top bar). applications_master_starter prepares an editable copy without saving.
 
 ## Routes
