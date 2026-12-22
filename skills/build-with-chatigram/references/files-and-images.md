@@ -36,32 +36,32 @@ The same file uploaded twice returns the stored copy. applications_files lists t
 
 ## Use them on pages and Master Templates
 
-- Image widget: props {"imageSource": "file", "source": "<the file's url>", "alt": "<description>"}. Section backgrounds take the same image fields, and any widget's or the page's style.backgroundImage takes a file's url too.
-- file widget (its type is in pages_schema), to offer a PDF or document: props {"source": "<url>", "label": "Get the menu", "fileName", "contentType", "size", "appearance": "card" | "button" | "link"}. Copy fileName, contentType and size from the file.
-- MediaPlayer widget, to play a video or a sound file: props {"source": "<the file's url>", "kind": "video" | "audio", "contentType", "fileName", "poster": "<an image file's url shown before a video plays>", "heading", "description", "appearance": "card" | "full-width" | "background", "controls", "autoplay", "muted", "loop", "height": "small" | "medium" | "large"}. Copy kind, contentType and fileName from the file. "background" makes a video the moving background of a page's top: it fills the width, plays muted in a loop without controls and shows heading and description over it; give it a poster too: visitors see it while the video loads, and preview screenshots show the poster (or a plain "Video" frame), never the moving video. A video that starts by itself always plays muted. YouTubePlayer stays the widget for YouTube links.
+- Image widget: props (imageSource: "file", source: "the file's url", alt: "description"). Section backgrounds take the same image fields, and any widget's or the page's style → backgroundImage takes a file's url too.
+- file widget (its type is in pages_schema), to offer a PDF or document: props (source: "url", label: "Get the menu", "fileName", "contentType", "size", appearance: "card" | "button" | "link"). Copy fileName, contentType and size from the file.
+- MediaPlayer widget, to play a video or a sound file: props (source: "the file's url", kind: "video" | "audio", "contentType", "fileName", poster: "an image file's url shown before a video plays", "heading", "description", appearance: "card" | "full-width" | "background", "controls", "autoplay", "muted", "loop", height: "small" | "medium" | "large"). Copy kind, contentType and fileName from the file. "background" makes a video the moving background of a page's top: it fills the width, plays muted in a loop without controls and shows heading and description over it; give it a poster too: visitors see it while the video loads, and preview screenshots show the poster (or a plain "Video" frame), never the moving video. A video that starts by itself always plays muted. YouTubePlayer stays the widget for YouTube links.
 - All three work on route Pages and in Master Template regions. Save the draft and preview it; visitors see the change after the next authorized publish.
 
 ## Make images look good
 
 Set an Image widget's look with its props and its style, then check it with a preview:
 
-- props.aspect "square", "wide" or "natural"; props → fit "cover" (crop to fill) or "contain" (show the whole image); props.imagePosition "center", "top", "bottom", "left" or "right" for which part stays in view when cropped.
-- style.width (20 to 100, percent of the space), style.height (pixels, up to 1200), style.radius (rounded corners, 0 to 64 pixels), style.shadow "soft" or "strong".
-- Phones and tablets: style → mobile and style.tablet take their own width and height, for example {"width": 60, "height": 260, "radius": 24, "shadow": "soft", "mobile": {"width": 100, "height": 200}}.
+- props → aspect "square", "wide" or "natural"; props → fit "cover" (crop to fill) or "contain" (show the whole image); props → imagePosition "center", "top", "bottom", "left" or "right" for which part stays in view when cropped.
+- style → width (20 to 100, percent of the space), style → height (pixels, up to 1200), style → radius (rounded corners, 0 to 64 pixels), style → shadow "soft" or "strong".
+- Phones and tablets: style → mobile and style → tablet take their own width and height, for example (width: 60, height: 260, radius: 24, shadow: "soft", mobile: (width: 100, height: 200)).
 - Leave the height out to keep the image's own proportions. With a height, fit decides between cropping and showing it whole.
 
-Example widget: {"type": "Image", "version": 1, "props": {"imageSource": "file", "source": "<url>", "alt": "Blue mug on a wooden table", "fit": "cover", "imagePosition": "center"}, "style": {"width": 60, "height": 260, "radius": 24, "shadow": "soft"}}. Write alt text that says what the image shows.
+Example widget: (type: "Image", version: 1, props: (imageSource: "file", source: "url", alt: "Blue mug on a wooden table", fit: "cover", imagePosition: "center"), style: (width: 60, height: 260, radius: 24, shadow: "soft")). Write alt text that says what the image shows.
 
 ## Product photos for a shop
 
 1. Put each photo in Files: the user drops attached images there, or applications_file_import for public addresses. Use applications_files for ids and urls.
-2. Store each photo for the products table: database_image_upload with the Database id and applicationFile {applicationId, fileId}.
+2. Store each photo for the products table: database_image_upload with the Database id and applicationFile (applicationId, fileId).
 3. Put the returned imageId in each product's Photo (IMAGE) column with update_record, or several at once with create_records_batch for new products.
 4. Show the products with a Records widget that includes the Photo column, or design your own product cards: a Repeater bound to the Products table with the Photo (IMAGE) column mapped to the role "source", and inside it a Card with an Image widget whose imageSource is "record" plus Text widgets for the name and price. Each card shows its own row's photo. Check the page with a preview.
 
 ## Images in a Database
 
-A Database IMAGE column holds an image id. Add the column with add_schema_columns (columnType IMAGE). Call database_image_upload with the databaseId and exactly one source: sourceUrl (a public https image) or applicationFile ({applicationId, fileId} of an image already in Files). It returns imageId; put that id as the column's value with create_record, create_records_batch or update_record. JPG, PNG, GIF or WebP up to 5 MB. Records widgets show IMAGE columns as pictures, for example product photos in a shop.
+A Database IMAGE column holds an image id. Add the column with add_schema_columns (columnType IMAGE). Call database_image_upload with the databaseId and exactly one source: sourceUrl (a public https image) or applicationFile ((applicationId, fileId) of an image already in Files). It returns imageId; put that id as the column's value with create_record, create_records_batch or update_record. JPG, PNG, GIF or WebP up to 5 MB. Records widgets show IMAGE columns as pictures, for example product photos in a shop.
 
 database_image_upload and record changes need the database:write permission. If Claude asks the user to approve more Chatigram access, retry the same call afterwards.
 
@@ -77,7 +77,7 @@ Files in the Files library are public. For private documents, such as CVs, contr
 
 ## Let visitors send a file with a form
 
-Put a FileUpload widget inside a Form whose form.submit runs a workflow (props {"label": "Your CV", "field": "cv", "required": true}). The visitor's file is checked and kept privately; the workflow receives its fileId as that field's value, for example fields → cv. To keep it, add a Database node in that workflow that writes the value into a FILE column; the table's rules then decide who may open it. A file no row keeps is removed after a week.
+Put a FileUpload widget inside a Form whose form → submit runs a workflow (props (label: "Your CV", field: "cv", required: true)). The visitor's file is checked and kept privately; the workflow receives its fileId as that field's value, for example fields → cv. To keep it, add a Database node in that workflow that writes the value into a FILE column; the table's rules then decide who may open it. A file no row keeps is removed after a week.
 
 For an Application whose visitors sign in, a Records widget with allowCreate and a FILE column is the simplest way: the visitor fills the form, attaches the file and the row is saved at once, with no workflow.
 

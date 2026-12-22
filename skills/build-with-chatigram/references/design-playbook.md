@@ -40,7 +40,7 @@ To take one section instead of the whole lists, call pages_component with compon
 
 ## 4. Buttons, links and icons
 
-- Link with appearance "button" (primary) or "secondary": href is an https address, an Application path such as /cart, #anchor of a Section, mailto: or tel:. At most two buttons together.
+- Link with appearance "button" (primary) or secondary: href is an https address, an Application path such as /cart, #anchor of a Section, mailto: or tel:. At most two buttons together.
 - Button variant primary, secondary or outline for buttons that run a workflow.
 - Rows: Stack direction "row" with justify start, center, between or equal.
 - Icons: chat, phone, mail, calendar, cart, info, book, star, heart, check, shield, truck, clock, map-pin, user, users, gift, tag, sparkles, leaf, coffee, briefcase, graduation-cap, stethoscope, home, camera, music, zap, globe, lock, credit-card, package, award, thumbs-up, smile, sun, utensils, scissors, dumbbell, car, plane, building, wrench, palette, code, chart, bell, search, settings, rocket. badge true gives a tinted circle.
@@ -51,26 +51,20 @@ Photos make the design; follow [files and images](files-and-images.md). Every im
 
 ## 6. Motion
 
-Sections fade in gently as visitors scroll and cards lift on hover. Slides show one child at a time (autoplay with interval 3–15 seconds for a hero, arrows, dots, peek for carousels). Set theme.motion "none" on a still page such as a dashboard. A short video, kept in the Application's Files, can be the moving background of the page's top: a MediaPlayer with appearance "background", its heading and description over the video and a poster picture for the first moment (see files-and-images). Keep such a video short, quiet and small (a few seconds, under 20 MB). Screenshots always show the finished page without motion.
+Sections fade in gently as visitors scroll and cards lift on hover. Slides show one child at a time (autoplay with interval 3–15 seconds for a hero, arrows, dots, peek for carousels). Set theme → motion "none" on a still page such as a dashboard. A short video, kept in the Application's Files, can be the moving background of the page's top: a MediaPlayer with appearance "background", its heading and description over the video and a poster picture for the first moment (see files-and-images). Keep such a video short, quiet and small (a few seconds, under 20 MB). Screenshots always show the finished page without motion.
 
 ## 7. The stylesheet
 
 When palette, colours, type and widget props can't express something, add CSS in the theme's css. It applies only inside this Application. Target widgets by their data attributes:
 
-- `[data-kind="Card"]`, `[data-kind="Section"]`, `[data-kind="Image"]`, `[data-kind="Link"]` and other widget types;
-- `[data-variant="display"]`, `[data-variant="eyebrow"]` and other Text variants;
-- `[data-widget="<widget id>"]` for one widget;
-- `#page-section-<anchor>` for a Section with that anchor.
+- the attribute data-kind holds the widget's type, such as Card, Section, Image or Link;
+- the attribute data-variant holds a Text widget's variant, such as display or eyebrow;
+- the attribute data-widget holds one widget's id;
+- a Section with an anchor has the element id page-section- followed by that anchor.
 
-Useful for: shadows and borders on cards, gradient bands, hover effects, letter-spacing, a sticky call to action, a highlight ribbon. Use the theme's variables so colours stay consistent: var(--accent), var(--ink), var(--muted), var(--page), var(--paper), var(--wash), var(--edge), var(--radius). Not allowed: url(), imports, font-face rules and backslashes. Keep it short; the theme and widget props come first. Leave built-in parts alone: no generated class names (`[class*="_..."]`), no rules on the header's cart link and no restyling of Records cards. Those rules override cardStyle, imageRatio and the header and break when Chatigram updates them; applications_check_design reports them as STYLESHEET_INTERNALS.
+Useful for: shadows and borders on cards, gradient bands, hover effects, letter-spacing, a sticky call to action, a highlight ribbon. Use the theme's variables so colours stay consistent: the custom properties named accent, ink, muted, page, paper, wash, edge and radius, each written with two leading hyphens. Not allowed: addresses, imports, font-face rules and backslashes. Keep it short; the theme and widget props come first. Leave built-in parts alone: no generated class names, no rules on the header's cart link and no restyling of Records cards. Those rules override cardStyle, imageRatio and the header and break when Chatigram updates them; applications_check_design reports them as STYLESHEET_INTERNALS.
 
-Example:
-
-```css
-[data-kind="Card"] { box-shadow: 0 10px 30px rgb(0 0 0 / 0.08); transition: transform .2s; }
-[data-kind="Card"]:hover { transform: translateY(-4px); }
-#page-section-phones { background: linear-gradient(180deg, var(--page), var(--wash)); }
-```
+Examples: a soft wide shadow with a short transform transition on Card widgets, a lift of 4 pixels while the pointer is over a card, and a gradient from the page colour to the wash colour behind one Section.
 
 ## 8. Shops and catalogues
 
