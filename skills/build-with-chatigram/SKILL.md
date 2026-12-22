@@ -52,7 +52,7 @@ Claude can't be woken by Chatigram events. For anything that must react by itsel
 
 ## Agent Canvas
 
-When the user names one of their Canvas agents, asks what their agents are doing, wants a ready-made job done by agents (a website, shop, booking site, customer chat, workflow, database, report, research, pictures and more), or wants to give an agent a file to work with, follow [Agent Canvas](references/agent-canvas.md). Agent Canvas works on the Pro plan only; when an organization doesn't have it, say so and offer the ordinary tools, as that guide explains.
+When the user names one of their Canvas agents, asks what their agents are doing, wants a ready-made job done by agents (a website, shop, booking site, customer chat, workflow, database, report, research and more), or wants to give an agent a file to work with, follow [Agent Canvas](references/agent-canvas.md). Agent Canvas works on the Pro plan only; when an organization doesn't have it, say so and offer the ordinary tools, as that guide explains.
 
 ## Notes and documentation
 
