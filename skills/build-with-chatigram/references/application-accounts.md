@@ -40,6 +40,8 @@ Page events in a published Application can run the bound workflows. Their trigge
 
 applications_settings reads description, icon, adding to a phone's home screen, search and sharing, analytics IDs and properties; applications_settings_update changes them with expectedRevision. Settings apply to the live Application at once, without Publish, so confirm changes that are visible to visitors. Analytics takes IDs only. Properties are public key/value text: pages can show the word property, a dot and the key inside double braces and workflows receive them; never store secrets there. iconUrl, seo → shareImageUrl and the sign-in logoUrl take the url of an image in the Application's Files. Images and documents on pages come from Files too; see [files and images](files-and-images.md).
 
+For a single Page that is not part of an Application, pages_domain_status and pages_change_domain do the same.
+
 applications_domain_status returns a custom domain's DNS records and progress; applications_change_domain attaches, verifies, activates or detaches a domain after explicit approval. When automatic is true, attaching is the only step: tell the user the TXT and CNAME (or A) records to add at their DNS provider. Chatigram then verifies, gets the HTTPS certificate and renews by itself, usually within minutes and sometimes a few hours. Call status again to follow progress.
 
 applications_page_usage lists where a Page is used across Application drafts and live routes; check it before changing or removing a shared Page.

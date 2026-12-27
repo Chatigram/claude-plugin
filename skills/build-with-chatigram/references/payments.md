@@ -51,6 +51,10 @@ applications_payments shows whether it is offered for the organization and the s
 - Its own payment page or link: use orders without online payment with paymentLink, and the owner confirms each payment.
 - An API: a workflow with an HTTP Request node can call it, for example when a new order row is added, and update the order's Status. Only mark an order Paid from the provider's own answer.
 
+## What was sold
+
+When the owner asks how sales are going, applications_sales lists them, newest first, with the buyer, the amount, what the organization receives and what was refunded. Orders confirmed by hand are rows of the shop's Orders table: read those with read_records.
+
 ## Never
 
 - Never replace a Cart or PayButton with a form: forms can't price or pay.

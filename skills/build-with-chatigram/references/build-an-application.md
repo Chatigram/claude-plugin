@@ -32,7 +32,7 @@ Build the home page completely before the other pages: hero with a real photo, t
 Then look at it:
 
 1. applications_render_preview_v4 for path / on DESKTOP, then MOBILE. Ask for one image at a time. Each image is a real screenshot with the real photos and products. Look at it against the quality bar in the design playbook.
-2. applications_preview_link gives a link anyone can open without signing in. Open it with your browsing tool when you have one, and give it to the user so they can look on their phone.
+2. applications_preview_link gives a link anyone can open without signing in. Open it with your browsing tool when you have one, and give it to the user so they can look on their phone. When the user wants nobody to open the draft through such links any more, applications_end_preview_links ends them all.
 3. Fix what you see, save, and look again. Two or three rounds are normal for a professional result.
 
 **Check:** you have seen the home page on desktop and phone and it meets the quality bar.
